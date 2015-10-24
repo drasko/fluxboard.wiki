@@ -6,3 +6,5 @@
 ### Library and footprint
 - https://github.com/jdunmire/kicad-ESP8266
 
+### Examples
+- http://www.limpkin.fr/index.php?post/2014/11/27/A-Development-Board-for-the-ESP8266-03
