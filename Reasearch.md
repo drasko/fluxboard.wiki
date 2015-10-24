@@ -3,6 +3,9 @@
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family
 
 ## Kicad
+### General
+- http://www.prototypeiteration.com/?tag=esp8266
+
 ### Library and footprint
 - https://github.com/jdunmire/kicad-ESP8266
 
@@ -14,6 +17,7 @@
 - http://fobit.blogspot.gr/2014/11/ch340g-in-eagle.html
 - http://hackaday.com/2014/12/02/finding-a-cheaper-usb-to-serial-chips/
 - http://axotron.se/blog/updated-arduino-nano-clones/
+- http://www.snapeda.com/parts/CH340/Eaton%20/%20Cutler%20Hammer/view-part/
 
 ### LDO
 #### AMS1117
@@ -28,6 +32,7 @@
 
 #### AP1117
 - http://www.diodes.com/_files/datasheets/AP1117.pdf
+- http://www.prototypeiteration.com/?p=127
 
 #### NCP1117
 - http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF
