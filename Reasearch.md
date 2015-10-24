@@ -12,3 +12,5 @@
 ### FTDI / CH340
 - http://www.element14.com/community/groups/internet-of-things/blog/2014/12/30/other-board-for-the-esp8266
 - http://fobit.blogspot.gr/2014/11/ch340g-in-eagle.html
+- http://hackaday.com/2014/12/02/finding-a-cheaper-usb-to-serial-chips/
+- http://axotron.se/blog/updated-arduino-nano-clones/
