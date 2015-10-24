@@ -20,7 +20,10 @@
 - http://www.advanced-monolithic.com/pdf/ds1117.pdf
 - http://iot-playground.com/2-uncategorised/17-esp8266-wifi-module-and-5v-arduino-connection
 
-#### LD1117
+### LD1117
+- https://www.sparkfun.com/datasheets/Components/LD1117V33.pdf
+
+#### LM1117
 - http://www.ti.com/lit/ds/symlink/lm1117-n.pdf
 
 #### AP1117
