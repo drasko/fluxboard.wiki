@@ -14,3 +14,18 @@
 - http://fobit.blogspot.gr/2014/11/ch340g-in-eagle.html
 - http://hackaday.com/2014/12/02/finding-a-cheaper-usb-to-serial-chips/
 - http://axotron.se/blog/updated-arduino-nano-clones/
+
+### LDO
+#### AMS1117
+- http://www.advanced-monolithic.com/pdf/ds1117.pdf
+- http://iot-playground.com/2-uncategorised/17-esp8266-wifi-module-and-5v-arduino-connection
+
+#### LD1117
+- http://www.ti.com/lit/ds/symlink/lm1117-n.pdf
+
+#### AP1117
+- http://www.diodes.com/_files/datasheets/AP1117.pdf
+
+#### NCP1117
+- http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF
+
