@@ -8,3 +8,4 @@
 
 ### Examples
 - http://www.limpkin.fr/index.php?post/2014/11/27/A-Development-Board-for-the-ESP8266-03
+- http://www.element14.com/community/groups/internet-of-things/blog/2014/12/30/other-board-for-the-esp8266
