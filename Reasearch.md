@@ -20,6 +20,10 @@
 - http://www.snapeda.com/parts/CH340/Eaton%20/%20Cutler%20Hammer/view-part/
 
 ### LDO
+- http://focus.ti.com/download/trng/docs/seminar/Topic%209%20-%20Understanding%20LDO%20dropout.pdf
+- https://www.youtube.com/watch?v=ykc49iiKyNM
+- https://www.youtube.com/watch?v=cM7t1Mpu7s4
+
 #### AMS1117
 - http://www.advanced-monolithic.com/pdf/ds1117.pdf
 - http://iot-playground.com/2-uncategorised/17-esp8266-wifi-module-and-5v-arduino-connection
