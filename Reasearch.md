@@ -41,3 +41,5 @@
 #### NCP1117
 - http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF
 
+### SIL-8
+- https://github.com/propane-and-electrons/kicad-libs
